@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="108" fill="#6c63ff"/>
+  <g transform="translate(96, 64)">
+    <!-- Anvil body -->
+    <rect x="16" y="240" width="288" height="48" rx="12" fill="#fff" opacity="0.9"/>
+    <rect x="64" y="196" width="192" height="56" rx="12" fill="#fff" opacity="0.95"/>
+    <rect x="120" y="280" width="80" height="40" rx="8" fill="#fff" opacity="0.85"/>
+    <!-- Hammer -->
+    <rect x="140" y="24" width="28" height="168" rx="10" fill="#fff" opacity="0.9" transform="rotate(-15, 154, 108)"/>
+    <rect x="100" y="8" width="112" height="52" rx="16" fill="#fff" transform="rotate(-15, 156, 34)"/>
+    <!-- Sparks -->
+    <circle cx="56" cy="168" r="14" fill="#fbbf24" opacity="0.9"/>
+    <circle cx="260" cy="140" r="11" fill="#fbbf24" opacity="0.8"/>
+    <circle cx="36" cy="120" r="9" fill="#fbbf24" opacity="0.7"/>
+    <circle cx="280" cy="188" r="12" fill="#fbbf24" opacity="0.85"/>
+    <circle cx="80" cy="100" r="7" fill="#fbbf24" opacity="0.65"/>
+    <circle cx="248" cy="100" r="8" fill="#fbbf24" opacity="0.75"/>
+    <!-- Lightbulb hint -->
+    <circle cx="160" cy="76" r="6" fill="#fbbf24" opacity="0.5"/>
+  </g>
+</svg>

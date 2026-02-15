@@ -1,0 +1,538 @@
+{
+  "problemCategories": [
+    {
+      "id": "time",
+      "label": "Time Management",
+      "painPoints": [
+        "too many tasks, no overview",
+        "procrastination and distraction",
+        "poor scheduling and missed deadlines",
+        "context switching between projects"
+      ],
+      "verbs": ["track", "organize", "schedule", "prioritize", "automate", "streamline"]
+    },
+    {
+      "id": "finance",
+      "label": "Personal Finance",
+      "painPoints": [
+        "no budget visibility",
+        "impulse spending",
+        "subscription creep",
+        "split expenses confusion",
+        "savings goals unclear"
+      ],
+      "verbs": ["budget", "track", "split", "save", "analyze", "forecast"]
+    },
+    {
+      "id": "health",
+      "label": "Health & Habits",
+      "painPoints": [
+        "inconsistent habits",
+        "no accountability",
+        "forgotten medication or supplements",
+        "poor sleep tracking",
+        "no meal planning"
+      ],
+      "verbs": ["track", "remind", "log", "visualize", "coach", "motivate"]
+    },
+    {
+      "id": "learning",
+      "label": "Learning & Skills",
+      "painPoints": [
+        "no structured learning path",
+        "tutorial hell",
+        "forgotten notes and highlights",
+        "no spaced repetition",
+        "skill gap uncertainty"
+      ],
+      "verbs": ["learn", "quiz", "review", "organize", "curate", "assess"]
+    },
+    {
+      "id": "productivity",
+      "label": "Creator Productivity",
+      "painPoints": [
+        "content idea drought",
+        "no editorial calendar",
+        "scattered drafts across tools",
+        "repurposing content is manual",
+        "analytics scattered"
+      ],
+      "verbs": ["generate", "plan", "draft", "repurpose", "schedule", "publish"]
+    },
+    {
+      "id": "social",
+      "label": "Social & Networking",
+      "painPoints": [
+        "losing touch with contacts",
+        "no CRM for personal relationships",
+        "event planning is chaotic",
+        "hard to coordinate groups",
+        "networking follow-ups forgotten"
+      ],
+      "verbs": ["connect", "remind", "coordinate", "plan", "follow-up", "nurture"]
+    },
+    {
+      "id": "freelance",
+      "label": "Freelance & Side Hustle",
+      "painPoints": [
+        "invoice tracking is messy",
+        "client communication scattered",
+        "time logging forgotten",
+        "project scope creep",
+        "pricing uncertainty"
+      ],
+      "verbs": ["invoice", "track", "propose", "manage", "price", "deliver"]
+    },
+    {
+      "id": "home",
+      "label": "Home & Household",
+      "painPoints": [
+        "chore distribution unfair",
+        "grocery lists scattered",
+        "maintenance tasks forgotten",
+        "utility bills not tracked",
+        "moving/renovation chaos"
+      ],
+      "verbs": ["organize", "assign", "remind", "track", "plan", "manage"]
+    },
+    {
+      "id": "travel",
+      "label": "Travel & Experiences",
+      "painPoints": [
+        "trip planning scattered across apps",
+        "packing lists forgotten",
+        "budget overrun on trips",
+        "no itinerary sharing",
+        "local recommendations lost"
+      ],
+      "verbs": ["plan", "pack", "budget", "share", "discover", "log"]
+    },
+    {
+      "id": "mental",
+      "label": "Mental Wellness",
+      "painPoints": [
+        "no mood tracking",
+        "journaling inconsistent",
+        "gratitude practice forgotten",
+        "stress triggers unknown",
+        "meditation not habitual"
+      ],
+      "verbs": ["journal", "track", "reflect", "breathe", "assess", "guide"]
+    }
+  ],
+  "targetGroups": [
+    {
+      "id": "students",
+      "label": "Students",
+      "constraints": ["limited budget", "mobile-first", "short attention span"],
+      "goals": ["better grades", "time management", "skill building", "social life balance"]
+    },
+    {
+      "id": "parents",
+      "label": "Busy Parents",
+      "constraints": ["very limited time", "needs simplicity", "often interrupted"],
+      "goals": ["family organization", "self-care", "household efficiency", "kids activities"]
+    },
+    {
+      "id": "freelancers",
+      "label": "Freelancers",
+      "constraints": ["variable income", "multi-client juggling", "self-motivated"],
+      "goals": ["steady income", "client management", "work-life balance", "portfolio growth"]
+    },
+    {
+      "id": "creators",
+      "label": "Content Creators",
+      "constraints": ["algorithm pressure", "content burnout", "multi-platform"],
+      "goals": ["consistent output", "audience growth", "monetization", "creative flow"]
+    },
+    {
+      "id": "remote",
+      "label": "Remote Workers",
+      "constraints": ["home distractions", "timezone juggling", "isolation"],
+      "goals": ["focused deep work", "team sync", "work-life boundaries", "career growth"]
+    },
+    {
+      "id": "seniors",
+      "label": "Seniors & Retirees",
+      "constraints": ["accessibility needs", "tech hesitancy", "larger text"],
+      "goals": ["staying connected", "health management", "hobbies", "memory aids"]
+    },
+    {
+      "id": "couples",
+      "label": "Couples",
+      "constraints": ["shared access needed", "different preferences", "privacy balance"],
+      "goals": ["shared finances", "date planning", "communication", "goal alignment"]
+    },
+    {
+      "id": "solopreneurs",
+      "label": "Solopreneurs",
+      "constraints": ["wearing all hats", "bootstrap budget", "scaling alone"],
+      "goals": ["automation", "revenue growth", "product-market fit", "efficiency"]
+    }
+  ],
+  "platforms": [
+    {
+      "id": "pwa",
+      "label": "PWA (Progressive Web App)",
+      "typicalFeatures": ["offline support", "installable", "push notifications", "responsive"],
+      "techHints": ["service workers", "manifest.json", "IndexedDB", "cache API"],
+      "folderStructure": [
+        "/index.html",
+        "/css/style.css",
+        "/js/app.js",
+        "/js/components/",
+        "/data/",
+        "/manifest.json",
+        "/service-worker.js",
+        "/icons/"
+      ]
+    },
+    {
+      "id": "webapp",
+      "label": "Web App",
+      "typicalFeatures": ["dashboard", "CRUD operations", "data visualization", "responsive"],
+      "techHints": ["vanilla JS or lightweight framework", "REST API ready", "localStorage", "CSS Grid"],
+      "folderStructure": [
+        "/index.html",
+        "/css/style.css",
+        "/js/app.js",
+        "/js/api.js",
+        "/js/components/",
+        "/js/utils/",
+        "/assets/"
+      ]
+    },
+    {
+      "id": "extension",
+      "label": "Chrome Extension",
+      "typicalFeatures": ["popup UI", "background script", "content script", "badge updates"],
+      "techHints": ["manifest v3", "chrome.storage API", "chrome.tabs API", "service worker background"],
+      "folderStructure": [
+        "/manifest.json",
+        "/popup/popup.html",
+        "/popup/popup.css",
+        "/popup/popup.js",
+        "/background.js",
+        "/content.js",
+        "/icons/"
+      ]
+    },
+    {
+      "id": "template",
+      "label": "Template / Tool Kit",
+      "typicalFeatures": ["generator UI", "export options", "customizable templates", "copy-to-clipboard"],
+      "techHints": ["template literals", "markdown export", "JSON config", "print CSS"],
+      "folderStructure": [
+        "/index.html",
+        "/css/style.css",
+        "/js/app.js",
+        "/js/templates/",
+        "/js/export.js",
+        "/data/templates.json",
+        "/assets/"
+      ]
+    }
+  ],
+  "effortLevels": [
+    {
+      "id": "low",
+      "label": "Low (Weekend Build)",
+      "scope": "Single-screen, 2-3 core features, localStorage only",
+      "recommendedDepth": "MVP with polished UI, no auth, no backend",
+      "maxFeatures": 4
+    },
+    {
+      "id": "medium",
+      "label": "Medium (1-2 Week Build)",
+      "scope": "Multi-screen, 5-7 features, optional API, data persistence",
+      "recommendedDepth": "Full app with settings, data export, basic analytics",
+      "maxFeatures": 7
+    },
+    {
+      "id": "advanced",
+      "label": "Advanced (Full Product)",
+      "scope": "Full app with auth, API, multi-user, monetization",
+      "recommendedDepth": "Production-ready with onboarding, analytics, payments",
+      "maxFeatures": 10
+    }
+  ],
+  "tones": [
+    {
+      "id": "practical",
+      "label": "Practical",
+      "style": "straightforward, utility-focused, no-frills naming"
+    },
+    {
+      "id": "bold",
+      "label": "Bold",
+      "style": "catchy names, strong claims, growth-oriented features"
+    },
+    {
+      "id": "premium",
+      "label": "Premium",
+      "style": "elegant naming, polished UX features, brand-conscious"
+    }
+  ],
+  "monetizationModels": {
+    "low": [
+      "Freemium with tip jar",
+      "One-time purchase ($2-5)",
+      "Open source with donations"
+    ],
+    "medium": [
+      "Freemium + Pro tier ($5/mo)",
+      "One-time license ($10-20)",
+      "Sponsorship / ad-supported free tier",
+      "Affiliate integrations"
+    ],
+    "advanced": [
+      "SaaS subscription ($10-30/mo)",
+      "Freemium + Teams plan",
+      "Marketplace / template store",
+      "White-label licensing",
+      "API access tier"
+    ]
+  },
+  "nameFragments": {
+    "prefixes": [
+      "Snap", "Quick", "Flow", "Zen", "Pulse", "Spark",
+      "Clear", "Bolt", "Hive", "Pixel", "Drift", "Bloom",
+      "Trace", "Mint", "Loop", "Dash", "Core", "Wave",
+      "Nest", "Forge", "Stack", "Shift", "Base", "Peak"
+    ],
+    "suffixes": [
+      "ly", "Hub", "Kit", "Pad", "Box", "Lab",
+      "ify", "Mate", "Track", "List", "Flow", "Desk",
+      "Sync", "Spot", "Lens", "Map", "Plan", "Log",
+      "Vault", "Board", "Base", "Grid", "Zone", "Pro"
+    ],
+    "categoryHints": {
+      "time": ["Chrono", "Tempo", "Clock", "Tick", "Schedule"],
+      "finance": ["Cash", "Coin", "Ledger", "Budget", "Wallet"],
+      "health": ["Vita", "Pulse", "Well", "Fit", "Care"],
+      "learning": ["Brain", "Skill", "Study", "Note", "Quiz"],
+      "productivity": ["Content", "Create", "Draft", "Post", "Idea"],
+      "social": ["Link", "Circle", "Meet", "Bond", "Net"],
+      "freelance": ["Gig", "Client", "Invoice", "Hustle", "Deal"],
+      "home": ["Nest", "Casa", "Tidy", "Pantry", "Chore"],
+      "travel": ["Trip", "Route", "Atlas", "Roam", "Pack"],
+      "mental": ["Calm", "Mind", "Soul", "Zen", "Ease"]
+    }
+  },
+  "featurePools": {
+    "time": {
+      "core": [
+        "Task inbox with quick add",
+        "Priority matrix (urgent/important)",
+        "Daily planner view",
+        "Pomodoro timer integration",
+        "Weekly review dashboard"
+      ],
+      "extended": [
+        "Time blocking calendar",
+        "Recurring task automation",
+        "Focus mode with distraction blocker",
+        "Project milestone tracking",
+        "Team task delegation",
+        "AI-powered task suggestions",
+        "Cross-device sync"
+      ]
+    },
+    "finance": {
+      "core": [
+        "Expense logging with categories",
+        "Monthly budget overview",
+        "Visual spending breakdown (chart)",
+        "Bill reminder notifications",
+        "Savings goal tracker"
+      ],
+      "extended": [
+        "Multi-currency support",
+        "Receipt photo capture",
+        "Subscription tracker and alerts",
+        "Split expenses with friends",
+        "Financial health score",
+        "Export to CSV/PDF",
+        "Bank sync (via API)"
+      ]
+    },
+    "health": {
+      "core": [
+        "Habit streak tracker",
+        "Daily check-in form",
+        "Water intake logger",
+        "Medication reminder",
+        "Simple mood tracker"
+      ],
+      "extended": [
+        "Workout log with templates",
+        "Meal planner with suggestions",
+        "Sleep quality tracker",
+        "Health metrics dashboard",
+        "Progress photo timeline",
+        "Wearable device sync",
+        "Community challenges"
+      ]
+    },
+    "learning": {
+      "core": [
+        "Note-taking with tags",
+        "Flashcard creator",
+        "Learning streak tracker",
+        "Resource bookmarking",
+        "Progress dashboard"
+      ],
+      "extended": [
+        "Spaced repetition algorithm",
+        "Course progress tracker",
+        "Study group features",
+        "Knowledge graph visualization",
+        "Quiz generator from notes",
+        "Certificate tracking",
+        "Mentor matching"
+      ]
+    },
+    "productivity": {
+      "core": [
+        "Content idea generator",
+        "Editorial calendar view",
+        "Draft editor with autosave",
+        "Platform posting checklist",
+        "Content performance log"
+      ],
+      "extended": [
+        "Multi-platform scheduler",
+        "SEO keyword suggestions",
+        "Content repurposing wizard",
+        "Hashtag manager",
+        "Analytics dashboard",
+        "Collaboration tools",
+        "Template library"
+      ]
+    },
+    "social": {
+      "core": [
+        "Contact list with notes",
+        "Last-contacted reminder",
+        "Birthday/event tracker",
+        "Quick message templates",
+        "Relationship strength score"
+      ],
+      "extended": [
+        "Group event planner",
+        "Shared wishlists",
+        "Contact import from CSV",
+        "Networking follow-up automation",
+        "Social media link aggregator",
+        "Gift idea tracker",
+        "Mutual interest matching"
+      ]
+    },
+    "freelance": {
+      "core": [
+        "Client project tracker",
+        "Simple invoice generator",
+        "Time logging per project",
+        "Income/expense summary",
+        "Proposal templates"
+      ],
+      "extended": [
+        "Contract template builder",
+        "Client portal with status updates",
+        "Automated payment reminders",
+        "Tax estimation calculator",
+        "Portfolio showcase page",
+        "Testimonial collector",
+        "Rate calculator tool"
+      ]
+    },
+    "home": {
+      "core": [
+        "Shared grocery list",
+        "Chore rotation schedule",
+        "Household bill splitter",
+        "Maintenance reminder calendar",
+        "Pantry inventory tracker"
+      ],
+      "extended": [
+        "Meal planning with grocery auto-list",
+        "Home improvement project tracker",
+        "Utility usage dashboard",
+        "Family calendar sync",
+        "Emergency contact & document vault",
+        "Moving checklist generator",
+        "Smart home integration"
+      ]
+    },
+    "travel": {
+      "core": [
+        "Trip itinerary builder",
+        "Packing list generator",
+        "Travel budget tracker",
+        "Place bookmarker with notes",
+        "Travel journal with photos"
+      ],
+      "extended": [
+        "Multi-city route planner",
+        "Group trip coordinator",
+        "Currency converter",
+        "Offline maps bookmark",
+        "Restaurant/activity recommendation engine",
+        "Flight/hotel price tracker",
+        "Travel document organizer"
+      ]
+    },
+    "mental": {
+      "core": [
+        "Daily mood logger",
+        "Gratitude journal (3 things)",
+        "Breathing exercise timer",
+        "Positive affirmation display",
+        "Weekly mood chart"
+      ],
+      "extended": [
+        "Guided meditation library",
+        "Stress trigger tracker",
+        "CBT thought record tool",
+        "Sleep hygiene checklist",
+        "Therapist session notes",
+        "Community support circles",
+        "Crisis resource quick-access"
+      ]
+    }
+  },
+  "platformFeatures": {
+    "pwa": ["Offline access", "Install to home screen", "Push notifications", "Background sync"],
+    "webapp": ["Responsive dashboard", "Data export", "Keyboard shortcuts", "Real-time updates"],
+    "extension": ["Browser toolbar access", "Context menu integration", "Tab management", "Page overlay"],
+    "template": ["One-click export", "Customizable templates", "Markdown output", "Print-friendly layout"]
+  },
+  "techStacks": {
+    "pwa": {
+      "low": "HTML, CSS, Vanilla JS, Service Workers, localStorage",
+      "medium": "HTML, CSS, Vanilla JS, IndexedDB, Workbox, Web Push API",
+      "advanced": "React/Preact, Tailwind, IndexedDB, Workbox, Firebase, Stripe"
+    },
+    "webapp": {
+      "low": "HTML, CSS, Vanilla JS, localStorage",
+      "medium": "HTML, CSS, Alpine.js or Vue, JSON Server or Supabase",
+      "advanced": "Next.js/SvelteKit, PostgreSQL, Auth.js, Stripe, Vercel"
+    },
+    "extension": {
+      "low": "HTML, CSS, Vanilla JS, Chrome Storage API",
+      "medium": "HTML, CSS, Vanilla JS, Chrome APIs, Background Service Worker",
+      "advanced": "React, Chrome APIs, Firebase, OAuth, Chrome Web Store"
+    },
+    "template": {
+      "low": "HTML, CSS, Vanilla JS, Clipboard API",
+      "medium": "HTML, CSS, Vanilla JS, jsPDF, FileSaver.js",
+      "advanced": "React, MDX, Puppeteer (PDF), Stripe, Template Marketplace"
+    }
+  },
+  "buildPromptTemplates": {
+    "pwa": "Build a PWA called \"{name}\" that solves {problem} for {target}. Core features: {features}. Use {techStack}. Must work offline with service workers. Include manifest.json and icons.",
+    "webapp": "Build a web app called \"{name}\" that solves {problem} for {target}. Core features: {features}. Use {techStack}. Responsive design, mobile-first.",
+    "extension": "Build a Chrome Extension called \"{name}\" that solves {problem} for {target}. Core features: {features}. Use {techStack}. Manifest V3 compatible.",
+    "template": "Build a template tool called \"{name}\" that solves {problem} for {target}. Core features: {features}. Use {techStack}. Include export and copy functionality."
+  }
+}

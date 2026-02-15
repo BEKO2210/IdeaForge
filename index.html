@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="BelKI IdeaForge - Generate buildable micro-app ideas in 10 seconds. Free, offline-first, no backend.">
+  <meta name="theme-color" content="#0f1117">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="BelKI IdeaForge">
+
+  <title>BelKI IdeaForge - Buildable Micro-App Ideas</title>
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+
+    <!-- Header -->
+    <header class="header">
+      <h1 class="header__title">BelKI IdeaForge</h1>
+      <p class="header__subtitle">Buildable Micro-App Ideas in 10 seconds</p>
+      <button class="header__theme-toggle" id="theme-toggle" aria-label="Toggle theme">&#9790;</button>
+    </header>
+
+    <!-- Generator Card -->
+    <section class="card" aria-label="Idea Generator">
+      <h2 class="card__title">Generate Your Idea</h2>
+
+      <div class="form-group">
+        <label for="cat-select">Problem Category</label>
+        <select id="cat-select">
+          <option value="" disabled selected>Select a category...</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="tg-select">Target Group</label>
+        <select id="tg-select">
+          <option value="" disabled selected>Select target group...</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="pf-select">Platform</label>
+          <select id="pf-select">
+            <option value="" disabled selected>Select...</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="eff-select">Effort Level</label>
+          <select id="eff-select">
+            <option value="" disabled selected>Select...</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group form-group--optional">
+        <label for="tone-select">Tone</label>
+        <select id="tone-select">
+          <option value="practical">Practical</option>
+        </select>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn btn--primary" id="generate-btn">Generate Idea</button>
+        <button class="btn btn--secondary" id="surprise-btn">Surprise Me</button>
+      </div>
+    </section>
+
+    <!-- Loading -->
+    <div class="loading" id="loading-overlay" aria-live="polite">
+      <div class="loading__spinner"></div>
+      <span class="loading__text">Forging your idea...</span>
+    </div>
+
+    <!-- Result Card -->
+    <section class="card result-card" id="result-card" aria-label="Generated Idea">
+      <div id="result-content"></div>
+
+      <div class="result-actions">
+        <button class="btn btn--ghost" id="copy-idea-btn">&#128203; Copy Idea</button>
+        <button class="btn btn--ghost" id="copy-prompt-btn">&#9000; Copy Prompt</button>
+        <button class="btn btn--ghost" id="save-btn">&#9825; Save</button>
+        <button class="btn btn--ghost" id="share-btn">&#128279; Share Link</button>
+      </div>
+    </section>
+
+    <!-- Favorites -->
+    <section class="card" id="favorites-section" aria-label="Saved Ideas">
+      <h2 class="card__title">Favorites</h2>
+      <div id="favorites-list"></div>
+      <div class="favorites__footer">
+        <button class="btn btn--danger" id="clear-all-btn" style="display:none">Clear All</button>
+      </div>
+    </section>
+
+    <!-- Lead Magnet CTA -->
+    <section class="card" aria-label="Stay Updated">
+      <h2 class="card__title">Stay Updated</h2>
+      <p class="cta__description">
+        Want updates about new features, templates, and the upcoming API?
+        Enter your email below and copy a pre-written message to send us.
+      </p>
+
+      <div class="form-group">
+        <label for="email-input">Your Email</label>
+        <input type="email" id="email-input" placeholder="you@example.com">
+      </div>
+
+      <div class="btn-row">
+        <button class="btn btn--secondary" id="copy-email-btn">Copy Update Request</button>
+      </div>
+
+      <p class="cta__hint">
+        Clicking copies a message with your email and favorite idea. Paste it into your email app and send it to us!
+      </p>
+
+      <hr class="cta__divider">
+
+      <p class="cta__description">
+        Have feedback? Copy a template and share your thoughts.
+      </p>
+      <div class="btn-row">
+        <button class="btn btn--ghost" id="copy-feedback-btn">Copy Feedback Template</button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>BelKI IdeaForge &middot; Lead Magnet Edition &middot; v1.0</p>
+      <p>Open Source &middot; No Backend &middot; Offline-First</p>
+    </footer>
+
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- Scripts (order matters: config, storage, engine, ui, app) -->
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
